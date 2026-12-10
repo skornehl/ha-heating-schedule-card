@@ -1,5 +1,7 @@
 # Heating Schedule Card
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/skornehl)
+
 A Lovelace card for Home Assistant that edits a **schedule helper** as a list of
 heating periods: *days · from · to · temperature*.
 
@@ -55,3 +57,7 @@ temperature_attribute: temperature          # optional, key in the block data (d
 ## License
 
 MIT
+
+## Support
+
+If this saves you time, you can [buy me a coffee](https://buymeacoffee.com/skornehl).
